@@ -177,3 +177,6 @@ outputs/
 *.urdf
 *.xml
 *.part
+examples/xlerobot
+src/lerobot/robots/xlerobot
+src/lerobot/robots/xlerobot_2wheels
